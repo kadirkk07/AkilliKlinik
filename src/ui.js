@@ -26,7 +26,7 @@ export function shared({root, key, lang, t}) {
   const sw = languageLink(root, key, lang);
   const header = `<a href="#main" class="skip">${t.skip}</a>
     <header><div class="wrap bar">${logo}
-      <nav id="nav" aria-label="${t.menu}">${links}</nav>
+      <nav id="nav" aria-label="${t.menu}">${links}${book("", "inside-menu")}</nav>
       <div class="actions"><a class="switch" href="${sw.href}" lang="${sw.lang}" hreflang="${sw.lang}" aria-label="${t.other}">${icon('globe')}${sw.lang.toUpperCase()}</a>
       ${book("","compact")}<button id="toggle" aria-controls="nav" aria-expanded="false" aria-label="${t.expanded}" data-open="${t.expanded}" data-close="${t.collapse}">${icon('menu')}${icon('close')}</button></div>
     </div></header>`;

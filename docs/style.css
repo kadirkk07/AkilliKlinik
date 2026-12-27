@@ -51,8 +51,9 @@ header { position:relative; z-index:4; border-bottom:1px solid var(--wash); back
 #toggle[aria-expanded=false] svg:last-child,#toggle[aria-expanded=true] svg:first-child { display:none }
 nav a { display:flex; align-items:center; min-height:44px; font-weight:500 }
 nav a[aria-current] { color:var(--blue); font-weight:650 }
-#nav { display:none; position:absolute; top:100%; left:0; right:0; padding:var(--s4) var(--pad) var(--s8); background:white; box-shadow:0 24px 35px #11294924 }
+#nav { display:none; position:absolute; top:100%; left:0; right:0; padding:var(--s4) var(--pad) var(--s8); max-height:calc(100dvh - var(--head)); overflow:auto; background:white; box-shadow:0 35px 35px #11294917,0 100vmax 0 100vmax #11294959 }
 #nav.open { display:block }
+.inside-menu { margin-top:var(--s5); width:100% }
 #nav a { min-height:60px; border-top:1px solid var(--wash); font-size:var(--lead) }
 #nav a:after { content:"↗"; margin-left:auto }
 .hero { display:grid; gap:var(--s8); padding-block:var(--s10) var(--s12) }
@@ -114,12 +115,17 @@ footer { padding-block:var(--s10) var(--s6); border-top:1px solid var(--wash) }
   .foot-nav,.note { flex-direction:row; align-items:center }
   .note { flex-wrap:wrap }
 }
+@media (min-width:600px) and (max-width:740px) {
+  figcaption { bottom:76px; left:var(--s4) }
+  .arrows { bottom:var(--s4); right:var(--s4) }
+  .gallery figure:after { background:linear-gradient(transparent 40%,#071d41d9) }
+}
 @media (min-width:960px) {
   :root { --pad:var(--s12); --head:88px; --h1:56px }
   .logo { font-size:29px }
   .logo img { width:42px }
-  #toggle { display:none }
-  #nav,#nav.open { position:static; padding:0; display:flex; gap:clamp(20px,2.6vw,40px); box-shadow:none }
+  #toggle,.inside-menu { display:none }
+  #nav,#nav.open { position:static; padding:0; max-height:none; overflow:visible; display:flex; gap:clamp(20px,2.6vw,40px); box-shadow:none }
   #nav a { min-height:44px; position:relative; border:none; font-size:var(--body) }
   #nav a:after { content:none }
   #nav a[aria-current]:after { content:""; height:2px; background:currentColor; position:absolute; inset:auto 0 0 }

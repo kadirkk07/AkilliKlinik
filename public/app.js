@@ -6,7 +6,7 @@ function menu(open) {
   toggle.setAttribute("aria-expanded", String(open));
   toggle.setAttribute("aria-label", open ? toggle.dataset.close : toggle.dataset.open);
   nav.classList.toggle("open", open);
-  if (open) nav.querySelector("a").focus();
+  if (open) nav.querySelector("a").focus({preventScroll:true});
 }
 toggle.addEventListener("click", () => menu(!nav.classList.contains("open")));
 document.addEventListener("keydown", event => {
@@ -24,6 +24,9 @@ document.addEventListener("focusin", event => {
 matchMedia("(min-width: 960px)").addEventListener("change", () => menu(false));
 
 const sw = one(".switch");
+if (document.querySelector(".error-page") && location.pathname.startsWith(sw.pathname.split("en/404.html")[0] + "en/") && document.documentElement.lang === "tr") {
+  location.replace(sw.href);
+}
 if (["#derya", "#mert", "#seda"].includes(location.hash)) sw.hash = location.hash;
 addEventListener("hashchange", () => {
   sw.hash = ["#derya", "#mert", "#seda"].includes(location.hash) ? location.hash : "";
@@ -85,6 +88,7 @@ for (const button of document.querySelectorAll("[data-book]")) {
     department.selectedIndex = current;
     if (button.dataset.book) department.value = button.dataset.book;
     listTimes();
+    if (nav.contains(button)) { menu(false); toggle.focus(); }
     dialog.showModal();
     showSummary(false);
   });
