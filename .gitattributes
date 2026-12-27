@@ -4,3 +4,8 @@
 *.png binary
 *.jpg binary
 *.woff2 binary
+
+# Kaynak arşivinde yayın çıktısı ve Git ayarları yer almasın.
+/docs export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
