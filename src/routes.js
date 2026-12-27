@@ -2,6 +2,8 @@
 // İç sayfalar da tasarımdaki adlarıyla bu tabloya eklenir.
 export const routes = {
   home: { tr: "", en: "en/" },
+  departments: { tr: 'bolumler/', en: 'en/departments/' },
+  doctors: { tr: 'hekimler/', en: 'en/doctors/' },
   contact: { tr: "iletisim/", en: "en/contact/" },
   missing: { tr: "404.html", en: "en/404.html" }
 };
