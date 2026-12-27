@@ -1,0 +1,22 @@
+# Yerel çıktılar
+/node_modules/
+/dist/
+/.next/
+/coverage/
+/reports/
+/teslim/
+/.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Tasarım kaynakları ve öğrenci bilgileri halka açık depoya girmez.
+*.psd
+*.psb
+*.zip
+*.docx
+*.pdf
+*.mp4
+*.mov
+/private/
