@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><defs><path id="leaf" d="M22 21.7C12 15.7 12.9 3 22 1c9.1 2 10 14.7 0 20.7Z"/></defs><g fill="#2357DB"><use href="#leaf"/><use href="#leaf" transform="rotate(90 22 22)"/><use href="#leaf" transform="rotate(180 22 22)"/><use href="#leaf" transform="rotate(270 22 22)"/></g></svg>
