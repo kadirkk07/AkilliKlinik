@@ -1,0 +1,17 @@
+# Nora Klinik
+
+> Fictional bilingual clinic website created for an educational project. It does not provide medical advice or accept real bookings.
+
+## Türkçe
+
+- [Ana sayfa](https://kadirkk07.github.io/AkilliKlinik/): Nora Klinik’in Antalya için tasarlanan akıllı klinik demosunda bölümleri ve hekimleri inceleyin, örnek randevunuzu planlayın.
+- [Bölümler](https://kadirkk07.github.io/AkilliKlinik/bolumler/): Kardiyoloji, iç hastalıkları ve çocuk sağlığı bölümlerini tanıyın. Muayene öncesi hazırlık notlarını ve ilgili hekimi görün.
+- [Hekimler](https://kadirkk07.github.io/AkilliKlinik/hekimler/): Nora Klinik’in örnek hekim kadrosunu uzmanlık alanına ve konuşulan dillere göre inceleyin. Uygun bir görüşme saati seçin.
+- [İletişim](https://kadirkk07.github.io/AkilliKlinik/iletisim/): Nora Klinik’in çalışma saatlerini, iletişim yollarını ve ziyaret öncesi sık sorulan soruların yanıtlarını inceleyin.
+
+## English
+
+- [Home](https://kadirkk07.github.io/AkilliKlinik/en/): Explore this Antalya smart clinic demo. Browse specialties, meet the doctors and plan a sample appointment in a few steps.
+- [Departments](https://kadirkk07.github.io/AkilliKlinik/en/departments/): Explore cardiology, internal medicine and pediatrics. Meet the doctors and see what you can bring to a visit.
+- [Doctors](https://kadirkk07.github.io/AkilliKlinik/en/doctors/): Browse the fictional Nora Klinik team by specialty and spoken language. Choose a time for a sample visit.
+- [Contact](https://kadirkk07.github.io/AkilliKlinik/en/contact/): Find Nora Klinik opening hours, contact options and answers to frequently asked questions before planning a visit.
