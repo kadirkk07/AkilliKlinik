@@ -44,3 +44,15 @@ Denemek için ana sayfada hekimi değiştirin ve randevu penceresini açın. Se�
 ## Kaynaklar
 
 Üç hekim portresi OpenAI görsel üretim aracıyla bu proje için oluşturuldu. Logo ve çizgi ikonlar SVG olarak çizildi. Yazı tipleri cihazdaki Segoe UI ve Georgia ailelerinden, bulunmadıklarında Arial ve Times New Roman’dan yükleniyor. Geliştirmede ChatGPT ve Codex desteği kullanıldı.
+
+## Erişilebilirliği kontrol etme
+
+Mobilde 390 px, tablette 768 px, masaüstünde 1440 px genişlik kullanarak aynı sayfayı deneyebilirsiniz.
+
+1. Tab ile “İçeriğe geç” bağlantısına ulaşın. Enter ile ana içeriğe geçin.
+2. Telefonda menüyü klavyeyle açıp Esc ile kapatın. Odak menü düğmesine geri döner.
+3. Ana sayfadaki oklarla hekimi değiştirin. Randevu penceresinde aynı hekim seçili gelir. Saat seçilene kadar özet düğmesi pasiftir.
+4. [İç hastalıkları profilinde](https://kadirkk07.github.io/AkilliKlinik/hekimler/#mert) dili değiştirin. İngilizce adreste de `#mert` korunur.
+5. İletişimde eksik e-posta ile gönderimi deneyin. İlk geçersiz alana odaklanılır. Hata düzeltildiğinde diğer girişler korunur.
+
+`test/accessibility.test.js` temadaki renk çiftlerini, düğme adlarını, form etiketlerini ve görsel açıklamalarını denetler. Portrelerdeki açık renkli önlükler için, fotoğrafın altından yukarı doğru koyu lacivert bir geçiş kullandım. Görsel değişirse hekim adının kontrastını ayrıca kontrol etmek gerekir.
