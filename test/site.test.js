@@ -8,6 +8,19 @@ import { screen } from "../src/screens.js";
 const root = siteRoot("https://example.org/AkilliKlinik/");
 const entries = pages(root);
 
+test("Ana sayfadaki iki adım ve hekim bağlantısı seçilen dilde kalır", () => {
+  for (const page of entries.filter(p => p.key === "home")) {
+    const t = copy[page.lang];
+    const props = { ...page,root,t };
+    const html = screen(props,shared(props));
+    const doctors = entries.find(p => p.key === "doctors" && p.lang === page.lang);
+    assert.equal(t.lead.length,2);
+    assert.ok(html.includes(`<p>${t.lead[0]} <span>${t.lead[1]}</span></p>`));
+    assert.equal(html.match(/class="text-link doctor-link"/g)?.length,1);
+    assert.ok(html.includes(`class="text-link doctor-link" href="${doctors.url.pathname}">${t.browse}`));
+  }
+});
+
 test("Beş sayfanın iki dilde başlıkları, açıklamaları ve içerikleri eksiksiz", () => {
   const titles = new Set();
   const descriptions = new Set();

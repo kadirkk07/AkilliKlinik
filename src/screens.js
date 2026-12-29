@@ -9,8 +9,8 @@ export function screen({key, t, lang}, {url, photo, book}) {
       <div class="hero-text">
         <div class="eyebrow"><span></span>${t.eyebrow}</div>
         <h1>${t.hero[0]} <em>${t.hero[1]}</em></h1>
-        <p>${t.lead}</p>
-        <div class="cta">${book()}<a class="text-link" href="${url('doctors')}">${t.browse}${icon('arrow')}</a></div>
+        <p>${t.lead[0]} <span>${t.lead[1]}</span></p>
+        <div class="cta">${book()}<a class="text-link doctor-link" href="${url('doctors')}">${t.browse}${icon('arrow')}</a></div>
       </div>
       <div class="gallery" role="group" aria-label="${t.carousel}">
         <div aria-live="polite" aria-atomic="true">${clinicians.map((d,i)=>`
